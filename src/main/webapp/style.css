@@ -1,0 +1,62 @@
+body {
+    font-family: Arial;
+    background: #f4f6f9;
+}
+
+h2 {
+    text-align: center;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #007bff;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+button {
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-add {
+    background: green;
+    color: white;
+}
+
+.btn-del {
+    background: red;
+    color: white;
+}
+
+.btn-edit {
+    background: orange;
+    color: white;
+}
+
+form.inline {
+    display: inline;
+}
+
+.search-bar {
+    margin-bottom: 15px;
+}
